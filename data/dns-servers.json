@@ -139,7 +139,8 @@
       "notes": "Cisco-owned free service. Standard tier blocks known phishing/malware domains.",
       "hosts": [
         { "host": "dns.opendns.com", "label": "Standard", "protocol": "dot+doh", "filters": ["malware"], "region": "global", "doh": "https://doh.opendns.com/dns-query", "ipv4": ["208.67.222.222", "208.67.220.220"], "notes": "" },
-        { "host": "familyshield.opendns.com", "label": "FamilyShield (adult blocking)", "protocol": "dot+doh", "filters": ["malware", "adult"], "region": "global", "doh": "https://doh.familyshield.opendns.com/dns-query", "ipv4": ["208.67.222.123", "208.67.220.123"], "notes": "Family-safe OpenDNS tier" }
+        { "host": "familyshield.opendns.com", "label": "FamilyShield (adult blocking)", "protocol": "dot+doh", "filters": ["malware", "adult"], "region": "global", "doh": "https://doh.familyshield.opendns.com/dns-query", "ipv4": ["208.67.222.123", "208.67.220.123"], "notes": "Family-safe OpenDNS tier" },
+        { "host": "sandbox.opendns.com", "label": "Sandbox (unfiltered)", "protocol": "dot+doh", "filters": ["none"], "region": "global", "doh": "https://doh.sandbox.opendns.com/dns-query", "ipv4": ["208.67.222.2", "208.67.220.2"], "notes": "No filtering, useful as a baseline" }
       ]
     },
     {
@@ -200,7 +201,8 @@
       "privacy": "unknown",
       "notes": "Indonesian community resolver. Unfiltered, useful for regional latency.",
       "hosts": [
-        { "host": "dns.bebasid.com", "label": "Standard", "protocol": "dot+doh", "filters": ["none"], "region": "indonesia", "doh": "https://dns.bebasid.com/dns-query", "ipv4": ["103.155.191.184", "51.79.168.220"], "notes": "" }
+        { "host": "dns.bebasid.com", "label": "Standard", "protocol": "dot+doh", "filters": ["none"], "region": "indonesia", "doh": "https://dns.bebasid.com/dns-query", "ipv4": ["103.155.191.184", "51.79.168.220"], "notes": "" },
+        { "host": "unfiltered.dns.bebasid.com", "label": "Unfiltered", "protocol": "dot+doh", "filters": ["none"], "region": "indonesia", "doh": "https://dns.bebasid.com/dns-query", "ipv4": ["103.155.191.184", "51.79.168.220"], "notes": "No blocking" }
       ]
     },
     {
@@ -305,7 +307,8 @@
       "privacy": "unknown",
       "notes": "Volunteer-run, family-safe resolver that filters adult content.",
       "hosts": [
-        { "host": "dns-dot.dnsforfamily.com", "label": "Family Filter", "protocol": "dot", "filters": ["adult"], "region": "global", "notes": "" }
+        { "host": "dns-dot.dnsforfamily.com", "label": "Family Filter", "protocol": "dot", "filters": ["adult"], "region": "global", "notes": "" },
+        { "host": "dns-doh.dnsforfamily.com", "label": "Family Filter (DoH)", "protocol": "doh", "filters": ["adult"], "region": "global", "doh": "https://dns-doh.dnsforfamily.com/dns-query", "ipv4": ["94.130.180.225", "78.47.64.161"], "notes": "DoH-only endpoint for apps that cannot use Android Private DNS" }
       ]
     },
     {
@@ -454,6 +457,71 @@
         { "host": "adl.adfilter.net", "label": "Adelaide", "protocol": "dot+doh", "filters": ["ads", "malware"], "region": "australia", "doh": "https://adl.adfilter.net/dns-query", "ipv4": ["103.249.238.124"], "notes": "" },
         { "host": "per.adfilter.net", "label": "Perth", "protocol": "dot+doh", "filters": ["ads", "malware"], "region": "australia", "doh": "https://per.adfilter.net/dns-query", "ipv4": ["203.29.241.7"], "notes": "" },
         { "host": "syd.adfilter.net", "label": "Sydney", "protocol": "dot+doh", "filters": ["ads", "malware"], "region": "australia", "doh": "https://syd.adfilter.net/dns-query", "ipv4": ["112.213.32.219"], "notes": "" }
+      ]
+    },
+    {
+      "id": "openbld",
+      "name": "OpenBLD.net",
+      "website": "https://openbld.net/",
+      "privacy": "minimal-log",
+      "notes": "Anycast DoH/DoT resolvers with about 1M ad, tracker and malware domains blocked. Logs are kept briefly for DDoS mitigation only.",
+      "hosts": [
+        { "host": "ada.openbld.net", "label": "ADA (ads, trackers, malware)", "protocol": "dot+doh", "filters": ["ads", "malware"], "region": "global", "doh": "https://ada.openbld.net/dns-query", "notes": "" },
+        { "host": "ric.openbld.net", "label": "RIC (relaxed filtering)", "protocol": "dot+doh", "filters": ["ads"], "region": "global", "doh": "https://ric.openbld.net/dns-query", "notes": "" }
+      ]
+    },
+    {
+      "id": "joindns4",
+      "name": "JoinDNS4.eu",
+      "website": "https://joindns4.eu/",
+      "privacy": "no-log",
+      "notes": "European non-profit DNS4EU service with protective, ad-blocking, child-safe and unfiltered tiers.",
+      "hosts": [
+        { "host": "protective.joindns4.eu", "label": "Protective (malware & phishing)", "protocol": "dot+doh", "filters": ["malware"], "region": "europe", "doh": "https://protective.joindns4.eu/dns-query", "ipv4": ["86.54.11.1", "86.54.11.201"], "notes": "" },
+        { "host": "child.joindns4.eu", "label": "Child (malware & adult)", "protocol": "dot+doh", "filters": ["malware", "adult"], "region": "europe", "doh": "https://child.joindns4.eu/dns-query", "ipv4": ["86.54.11.12", "86.54.11.212"], "notes": "" },
+        { "host": "noads.joindns4.eu", "label": "No ads (malware & ads)", "protocol": "dot+doh", "filters": ["ads", "malware"], "region": "europe", "doh": "https://noads.joindns4.eu/dns-query", "ipv4": ["86.54.11.13", "86.54.11.213"], "notes": "" },
+        { "host": "child-noads.joindns4.eu", "label": "Child + no ads", "protocol": "dot+doh", "filters": ["ads", "malware", "adult"], "region": "europe", "doh": "https://child-noads.joindns4.eu/dns-query", "ipv4": ["86.54.11.11", "86.54.11.211"], "notes": "" },
+        { "host": "unfiltered.joindns4.eu", "label": "Unfiltered", "protocol": "dot+doh", "filters": ["none"], "region": "europe", "doh": "https://unfiltered.joindns4.eu/dns-query", "ipv4": ["86.54.11.100", "86.54.11.200"], "notes": "" }
+      ]
+    },
+    {
+      "id": "applied-privacy",
+      "name": "Applied Privacy",
+      "website": "https://www.applied-privacy.net/",
+      "privacy": "no-log",
+      "notes": "Austrian privacy project offering a no-log DoH and DoT resolver.",
+      "hosts": [
+        { "host": "dot1.applied-privacy.net", "label": "DoT / DoH", "protocol": "dot+doh", "filters": ["none"], "region": "europe", "doh": "https://doh.applied-privacy.net/query", "notes": "" }
+      ]
+    },
+    {
+      "id": "cert-ee",
+      "name": "CERT-EE DNS",
+      "website": "https://www.cert.ee/",
+      "privacy": "no-log",
+      "notes": "Estonian CERT public resolver that blocks malware and phishing domains.",
+      "hosts": [
+        { "host": "dns.cert.ee", "label": "Malware & phishing blocking", "protocol": "dot+doh", "filters": ["malware"], "region": "europe", "doh": "https://dns.cert.ee/dns-query", "notes": "" }
+      ]
+    },
+    {
+      "id": "onedns",
+      "name": "OneDNS",
+      "website": "https://www.onedns.net/",
+      "privacy": "unknown",
+      "notes": "Chinese public resolver with ad and malware filtering. DoH is served on 443.",
+      "hosts": [
+        { "host": "dot.onedns.net", "label": "Filtered (ads & malware)", "protocol": "dot+doh", "filters": ["ads", "malware"], "region": "china", "doh": "https://doh.onedns.net/dns-query", "ipv4": ["52.80.66.66", "117.50.22.22"], "notes": "" }
+      ]
+    },
+    {
+      "id": "caliph",
+      "name": "Caliph DNS",
+      "website": "https://dns.caliph.dev/",
+      "privacy": "unknown",
+      "notes": "Indonesian public resolver that enforces SafeSearch and blocks adult content.",
+      "hosts": [
+        { "host": "dns.caliph.dev", "label": "SafeSearch (adult blocking)", "protocol": "dot+doh", "filters": ["adult"], "region": "indonesia", "doh": "https://dns.caliph.dev/dns-query", "ipv4": ["160.19.167.150"], "notes": "" }
       ]
     }
   ]
