@@ -1,8 +1,8 @@
 {
   "schema": "dns-server-list/v2",
   "title": "Private DNS Server List",
-  "updated": "2026-11-10",
-  "verified": "2026-11-10",
+  "updated": "2026-12-10",
+  "verified": "2026-12-10",
   "description": "A curated, live-verified list of free public DNS-over-TLS (DoT) / DNS-over-HTTPS (DoH) endpoints for Android Private DNS and every other encrypted-DNS setup. Every endpoint in this file answered a real DNS query when it was added; dead services are removed instead of being left to fail silently.",
   "filters": {
     "none": "No filtering — pure resolver",
@@ -88,10 +88,13 @@
       "privacy": "minimal-log",
       "notes": "Free managed DNS tiers; no account required. p3 is the only free resolver that also blocks social media.",
       "hosts": [
-        { "host": "p0.freedns.controld.com", "label": "Non-filtering", "protocol": "dot+doh", "filters": ["none"], "region": "global", "doh": "https://p0.freedns.controld.com/dns-query", "ipv4": ["76.76.2.0", "76.76.10.0"], "notes": "" },
-        { "host": "p1.freedns.controld.com", "label": "Block malware", "protocol": "dot+doh", "filters": ["malware"], "region": "global", "doh": "https://p1.freedns.controld.com/dns-query", "ipv4": ["76.76.2.1", "76.76.10.1"], "notes": "" },
-        { "host": "p2.freedns.controld.com", "label": "Block malware + ads", "protocol": "dot+doh", "filters": ["malware", "ads"], "region": "global", "doh": "https://p2.freedns.controld.com/dns-query", "ipv4": ["76.76.2.2", "76.76.10.2"], "notes": "" },
-        { "host": "p3.freedns.controld.com", "label": "Block malware + ads + social", "protocol": "dot+doh", "filters": ["malware", "ads", "social"], "region": "global", "doh": "https://p3.freedns.controld.com/dns-query", "ipv4": ["76.76.2.3", "76.76.10.3"], "notes": "Also blocks TikTok/Instagram/Facebook entirely — use ShortsGuard if you need those apps" }
+        { "host": "p0.freedns.controld.com", "label": "Non-filtering", "protocol": "dot+doh", "filters": ["none"], "region": "global", "doh": "https://freedns.controld.com/p0", "ipv4": ["76.76.2.0", "76.76.10.0"], "notes": "" },
+        { "host": "p1.freedns.controld.com", "label": "Block malware", "protocol": "dot+doh", "filters": ["malware"], "region": "global", "doh": "https://freedns.controld.com/p1", "ipv4": ["76.76.2.1", "76.76.10.1"], "notes": "" },
+        { "host": "p2.freedns.controld.com", "label": "Block malware + ads", "protocol": "dot+doh", "filters": ["malware", "ads"], "region": "global", "doh": "https://freedns.controld.com/p2", "ipv4": ["76.76.2.2", "76.76.10.2"], "notes": "" },
+        { "host": "p3.freedns.controld.com", "label": "Block malware + ads + social", "protocol": "dot+doh", "filters": ["malware", "ads", "social"], "region": "global", "doh": "https://freedns.controld.com/p3", "ipv4": ["76.76.2.3", "76.76.10.3"], "notes": "Also blocks TikTok/Instagram/Facebook entirely — use ShortsGuard if you need those apps" },
+        { "host": "uncensored.freedns.controld.com", "label": "Uncensored", "protocol": "dot+doh", "filters": ["none"], "region": "global", "doh": "https://freedns.controld.com/uncensored", "ipv4": ["76.76.2.5", "76.76.10.5"], "notes": "No filtering" },
+        { "host": "x-oisd.freedns.controld.com", "label": "OISD Full blocklist", "protocol": "dot+doh", "filters": ["malware", "ads"], "region": "global", "doh": "https://freedns.controld.com/x-oisd", "ipv4": ["76.76.2.32", "76.76.10.32"], "notes": "OISD full list: ads, trackers and phishing with few false positives" },
+        { "host": "x-oisd-basic.freedns.controld.com", "label": "OISD Basic blocklist", "protocol": "dot+doh", "filters": ["malware", "ads"], "region": "global", "doh": "https://freedns.controld.com/x-oisd-basic", "ipv4": ["76.76.2.33", "76.76.10.33"], "notes": "Smaller OISD variant focused on ads and mobile app ads" }
       ]
     },
     {
@@ -429,6 +432,28 @@
       "notes": "Privacy-focused registrar's public resolver. No logging, no filtering.",
       "hosts": [
         { "host": "dns.njal.la", "label": "Standard", "protocol": "dot+doh", "filters": ["none"], "region": "sweden", "doh": "https://dns.njal.la/dns-query", "notes": "" }
+      ]
+    },
+    {
+      "id": "andrews-arnold",
+      "name": "Andrews & Arnold",
+      "website": "https://www.aa.net.uk/dns/",
+      "privacy": "no-log",
+      "notes": "Independent UK ISP resolver with DNSSEC validation and a published no-logging policy.",
+      "hosts": [
+        { "host": "dns.aa.net.uk", "label": "Standard", "protocol": "dot+doh", "filters": ["none"], "region": "global", "doh": "https://dns.aa.net.uk/dns-query", "ipv4": ["217.169.20.22"], "notes": "" }
+      ]
+    },
+    {
+      "id": "adfilter",
+      "name": "AdFilter",
+      "website": "https://adfilter.com/",
+      "privacy": "no-log",
+      "notes": "Australian community resolver that blocks ads, trackers and malware with no persistent logs.",
+      "hosts": [
+        { "host": "adl.adfilter.net", "label": "Adelaide", "protocol": "dot+doh", "filters": ["ads", "malware"], "region": "australia", "doh": "https://adl.adfilter.net/dns-query", "ipv4": ["103.249.238.124"], "notes": "" },
+        { "host": "per.adfilter.net", "label": "Perth", "protocol": "dot+doh", "filters": ["ads", "malware"], "region": "australia", "doh": "https://per.adfilter.net/dns-query", "ipv4": ["203.29.241.7"], "notes": "" },
+        { "host": "syd.adfilter.net", "label": "Sydney", "protocol": "dot+doh", "filters": ["ads", "malware"], "region": "australia", "doh": "https://syd.adfilter.net/dns-query", "ipv4": ["112.213.32.219"], "notes": "" }
       ]
     }
   ]
