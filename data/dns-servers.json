@@ -78,7 +78,9 @@
       "privacy": "minimal-log",
       "notes": "Family/halal filter: ads, trackers, malware, adult and gambling blocked, SafeSearch enforced. Query logs auto-delete within 48h. No account needed.",
       "hosts": [
-        { "host": "medium.kahfguard.com", "label": "Medium — family filter (ads, malware, adult, gambling)", "protocol": "dot+doh", "filters": ["ads", "malware", "adult"], "region": "global", "doh": "https://medium.kahfguard.com/dns-query", "ipv4": ["142.132.207.231", "157.90.95.113"], "notes": "SafeSearch enforced (www.google.com → forcesafesearch). DoQ and DoH3 also available. Router users can request regional IPs by email." }
+        { "host": "medium.kahfguard.com", "label": "Medium — family filter (ads, malware, adult, gambling)", "protocol": "dot+doh", "filters": ["ads", "malware", "adult"], "region": "global", "doh": "https://medium.kahfguard.com/dns-query", "ipv4": ["142.132.207.231", "157.90.95.113", "203.190.10.120"], "notes": "SafeSearch enforced (www.google.com → forcesafesearch). DoQ and DoH3 also available. Router users can request regional IPs by email." },
+        { "host": "low.kahfguard.com", "label": "Low — blocks harmful and inappropriate sites", "protocol": "dot+doh", "filters": ["malware", "adult"], "region": "global", "doh": "https://low.kahfguard.com/dns-query", "ipv4": ["203.190.10.120"], "notes": "Lightest family tier: known harmful, dangerous and explicitly inappropriate sites." },
+        { "host": "high.kahfguard.com", "label": "High — strongest filter (YouTube Restricted)", "protocol": "dot+doh", "filters": ["ads", "malware", "adult"], "region": "global", "doh": "https://high.kahfguard.com/dns-query", "ipv4": ["203.190.10.120"], "notes": "Everything in Medium plus YouTube Restricted Mode and comments disabled." }
       ]
     },
     {
