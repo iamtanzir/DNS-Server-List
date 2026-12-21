@@ -1,6 +1,6 @@
 {
   "schema": "dns-health/v1",
-  "checked": "2026-12-14T19:38:32Z",
+  "checked": "2026-12-21T10:52:34Z",
   "query": "example.com/A",
   "summary": {
     "checked": 90,
@@ -9,38 +9,114 @@
     "dead": 2
   },
   "results": {
-    "p3.freedns.controld.com": {
+    "p1.freedns.controld.com": {
       "protocol": "dot+doh",
       "dot": {
         "status": "ok",
-        "latency_ms": 93,
+        "latency_ms": 92,
         "ip": "76.76.2.11",
         "rcode": 0,
         "answers": 2
       },
       "doh": {
         "status": "ok",
-        "latency_ms": 102,
-        "url": "https://freedns.controld.com/p3",
+        "latency_ms": 50,
+        "url": "https://freedns.controld.com/p1",
         "rcode": 0,
         "answers": 2,
         "method": "POST"
       },
       "overall": "ok"
     },
-    "dns.google": {
+    "security.cloudflare-dns.com": {
       "protocol": "dot+doh",
       "dot": {
         "status": "ok",
-        "latency_ms": 108,
-        "ip": "8.8.8.8",
+        "latency_ms": 91,
+        "ip": "1.0.0.2",
         "rcode": 0,
         "answers": 2
       },
       "doh": {
         "status": "ok",
-        "latency_ms": 112,
-        "url": "https://dns.google/dns-query",
+        "latency_ms": 59,
+        "url": "https://security.cloudflare-dns.com/dns-query",
+        "rcode": 0,
+        "answers": 2,
+        "method": "POST"
+      },
+      "overall": "ok"
+    },
+    "one.one.one.one": {
+      "protocol": "dot+doh",
+      "dot": {
+        "status": "ok",
+        "latency_ms": 92,
+        "ip": "1.0.0.1",
+        "rcode": 0,
+        "answers": 2
+      },
+      "doh": {
+        "status": "ok",
+        "latency_ms": 64,
+        "url": "https://one.one.one.one/dns-query",
+        "rcode": 0,
+        "answers": 2,
+        "method": "POST"
+      },
+      "overall": "ok"
+    },
+    "p0.freedns.controld.com": {
+      "protocol": "dot+doh",
+      "dot": {
+        "status": "ok",
+        "latency_ms": 91,
+        "ip": "76.76.2.11",
+        "rcode": 0,
+        "answers": 2
+      },
+      "doh": {
+        "status": "ok",
+        "latency_ms": 68,
+        "url": "https://freedns.controld.com/p0",
+        "rcode": 0,
+        "answers": 2,
+        "method": "POST"
+      },
+      "overall": "ok"
+    },
+    "p2.freedns.controld.com": {
+      "protocol": "dot+doh",
+      "dot": {
+        "status": "ok",
+        "latency_ms": 73,
+        "ip": "76.76.2.11",
+        "rcode": 0,
+        "answers": 2
+      },
+      "doh": {
+        "status": "ok",
+        "latency_ms": 87,
+        "url": "https://freedns.controld.com/p2",
+        "rcode": 0,
+        "answers": 2,
+        "method": "POST"
+      },
+      "overall": "ok"
+    },
+    "p3.freedns.controld.com": {
+      "protocol": "dot+doh",
+      "dot": {
+        "status": "ok",
+        "latency_ms": 94,
+        "ip": "76.76.2.11",
+        "rcode": 0,
+        "answers": 2
+      },
+      "doh": {
+        "status": "ok",
+        "latency_ms": 66,
+        "url": "https://freedns.controld.com/p3",
         "rcode": 0,
         "answers": 2,
         "method": "POST"
@@ -51,14 +127,14 @@
       "protocol": "dot+doh",
       "dot": {
         "status": "ok",
-        "latency_ms": 117,
+        "latency_ms": 96,
         "ip": "76.76.2.11",
         "rcode": 0,
         "answers": 2
       },
       "doh": {
         "status": "ok",
-        "latency_ms": 98,
+        "latency_ms": 63,
         "url": "https://freedns.controld.com/x-oisd-basic",
         "rcode": 0,
         "answers": 2,
@@ -70,34 +146,15 @@
       "protocol": "dot+doh",
       "dot": {
         "status": "ok",
-        "latency_ms": 124,
+        "latency_ms": 96,
         "ip": "76.76.2.11",
         "rcode": 0,
         "answers": 2
       },
       "doh": {
         "status": "ok",
-        "latency_ms": 105,
+        "latency_ms": 66,
         "url": "https://freedns.controld.com/uncensored",
-        "rcode": 0,
-        "answers": 2,
-        "method": "POST"
-      },
-      "overall": "ok"
-    },
-    "one.one.one.one": {
-      "protocol": "dot+doh",
-      "dot": {
-        "status": "ok",
-        "latency_ms": 134,
-        "ip": "1.1.1.1",
-        "rcode": 0,
-        "answers": 2
-      },
-      "doh": {
-        "status": "ok",
-        "latency_ms": 110,
-        "url": "https://one.one.one.one/dns-query",
         "rcode": 0,
         "answers": 2,
         "method": "POST"
@@ -108,14 +165,14 @@
       "protocol": "dot+doh",
       "dot": {
         "status": "ok",
-        "latency_ms": 102,
+        "latency_ms": 94,
         "ip": "76.76.2.11",
         "rcode": 0,
         "answers": 2
       },
       "doh": {
         "status": "ok",
-        "latency_ms": 136,
+        "latency_ms": 70,
         "url": "https://freedns.controld.com/x-oisd",
         "rcode": 0,
         "answers": 2,
@@ -123,171 +180,19 @@
       },
       "overall": "ok"
     },
-    "dns11.quad9.net": {
+    "dns.google": {
       "protocol": "dot+doh",
       "dot": {
         "status": "ok",
-        "latency_ms": 142,
-        "ip": "9.9.9.11",
+        "latency_ms": 99,
+        "ip": "8.8.4.4",
         "rcode": 0,
         "answers": 2
       },
       "doh": {
         "status": "ok",
-        "latency_ms": 109,
-        "url": "https://dns11.quad9.net/dns-query",
-        "rcode": 0,
-        "answers": 2,
-        "method": "POST"
-      },
-      "overall": "ok"
-    },
-    "1dot1dot1dot1.cloudflare-dns.com": {
-      "protocol": "dot+doh",
-      "dot": {
-        "status": "ok",
-        "latency_ms": 133,
-        "ip": "1.1.1.1",
-        "rcode": 0,
-        "answers": 2
-      },
-      "doh": {
-        "status": "ok",
-        "latency_ms": 121,
-        "url": "https://1dot1dot1dot1.cloudflare-dns.com/dns-query",
-        "rcode": 0,
-        "answers": 2,
-        "method": "POST"
-      },
-      "overall": "ok"
-    },
-    "p0.freedns.controld.com": {
-      "protocol": "dot+doh",
-      "dot": {
-        "status": "ok",
-        "latency_ms": 119,
-        "ip": "76.76.2.11",
-        "rcode": 0,
-        "answers": 2
-      },
-      "doh": {
-        "status": "ok",
-        "latency_ms": 128,
-        "url": "https://freedns.controld.com/p0",
-        "rcode": 0,
-        "answers": 2,
-        "method": "POST"
-      },
-      "overall": "ok"
-    },
-    "family.cloudflare-dns.com": {
-      "protocol": "dot+doh",
-      "dot": {
-        "status": "ok",
-        "latency_ms": 143,
-        "ip": "1.1.1.3",
-        "rcode": 0,
-        "answers": 2
-      },
-      "doh": {
-        "status": "ok",
-        "latency_ms": 114,
-        "url": "https://family.cloudflare-dns.com/dns-query",
-        "rcode": 0,
-        "answers": 2,
-        "method": "POST"
-      },
-      "overall": "ok"
-    },
-    "p1.freedns.controld.com": {
-      "protocol": "dot+doh",
-      "dot": {
-        "status": "ok",
-        "latency_ms": 130,
-        "ip": "76.76.2.11",
-        "rcode": 0,
-        "answers": 2
-      },
-      "doh": {
-        "status": "ok",
-        "latency_ms": 122,
-        "url": "https://freedns.controld.com/p1",
-        "rcode": 0,
-        "answers": 2,
-        "method": "POST"
-      },
-      "overall": "ok"
-    },
-    "p2.freedns.controld.com": {
-      "protocol": "dot+doh",
-      "dot": {
-        "status": "ok",
-        "latency_ms": 113,
-        "ip": "76.76.2.11",
-        "rcode": 0,
-        "answers": 2
-      },
-      "doh": {
-        "status": "ok",
-        "latency_ms": 138,
-        "url": "https://freedns.controld.com/p2",
-        "rcode": 0,
-        "answers": 2,
-        "method": "POST"
-      },
-      "overall": "ok"
-    },
-    "security.cloudflare-dns.com": {
-      "protocol": "dot+doh",
-      "dot": {
-        "status": "ok",
-        "latency_ms": 148,
-        "ip": "1.1.1.2",
-        "rcode": 0,
-        "answers": 2
-      },
-      "doh": {
-        "status": "ok",
-        "latency_ms": 141,
-        "url": "https://security.cloudflare-dns.com/dns-query",
-        "rcode": 0,
-        "answers": 2,
-        "method": "POST"
-      },
-      "overall": "ok"
-    },
-    "dns10.quad9.net": {
-      "protocol": "dot+doh",
-      "dot": {
-        "status": "ok",
-        "latency_ms": 207,
-        "ip": "9.9.9.10",
-        "rcode": 0,
-        "answers": 2
-      },
-      "doh": {
-        "status": "ok",
-        "latency_ms": 82,
-        "url": "https://dns10.quad9.net/dns-query",
-        "rcode": 0,
-        "answers": 2,
-        "method": "POST"
-      },
-      "overall": "ok"
-    },
-    "dns9.quad9.net": {
-      "protocol": "dot+doh",
-      "dot": {
-        "status": "ok",
-        "latency_ms": 271,
-        "ip": "9.9.9.9",
-        "rcode": 0,
-        "answers": 2
-      },
-      "doh": {
-        "status": "ok",
-        "latency_ms": 79,
-        "url": "https://dns9.quad9.net/dns-query",
+        "latency_ms": 77,
+        "url": "https://dns.google/dns-query",
         "rcode": 0,
         "answers": 2,
         "method": "POST"
@@ -298,15 +203,72 @@
       "protocol": "dot+doh",
       "dot": {
         "status": "ok",
-        "latency_ms": 277,
+        "latency_ms": 165,
         "ip": "9.9.9.9",
         "rcode": 0,
         "answers": 2
       },
       "doh": {
         "status": "ok",
-        "latency_ms": 73,
+        "latency_ms": 44,
         "url": "https://dns.quad9.net/dns-query",
+        "rcode": 0,
+        "answers": 2,
+        "method": "POST"
+      },
+      "overall": "ok"
+    },
+    "dns9.quad9.net": {
+      "protocol": "dot+doh",
+      "dot": {
+        "status": "ok",
+        "latency_ms": 169,
+        "ip": "9.9.9.9",
+        "rcode": 0,
+        "answers": 2
+      },
+      "doh": {
+        "status": "ok",
+        "latency_ms": 41,
+        "url": "https://dns9.quad9.net/dns-query",
+        "rcode": 0,
+        "answers": 2,
+        "method": "POST"
+      },
+      "overall": "ok"
+    },
+    "dns10.quad9.net": {
+      "protocol": "dot+doh",
+      "dot": {
+        "status": "ok",
+        "latency_ms": 182,
+        "ip": "9.9.9.10",
+        "rcode": 0,
+        "answers": 2
+      },
+      "doh": {
+        "status": "ok",
+        "latency_ms": 36,
+        "url": "https://dns10.quad9.net/dns-query",
+        "rcode": 0,
+        "answers": 2,
+        "method": "POST"
+      },
+      "overall": "ok"
+    },
+    "dns11.quad9.net": {
+      "protocol": "dot+doh",
+      "dot": {
+        "status": "ok",
+        "latency_ms": 192,
+        "ip": "9.9.9.11",
+        "rcode": 0,
+        "answers": 2
+      },
+      "doh": {
+        "status": "ok",
+        "latency_ms": 37,
+        "url": "https://dns11.quad9.net/dns-query",
         "rcode": 0,
         "answers": 2,
         "method": "POST"
@@ -317,129 +279,15 @@
       "protocol": "dot+doh",
       "dot": {
         "status": "ok",
-        "latency_ms": 85,
+        "latency_ms": 71,
         "ip": "208.67.222.222",
         "rcode": 0,
         "answers": 2
       },
       "doh": {
         "status": "ok",
-        "latency_ms": 85,
+        "latency_ms": 76,
         "url": "https://doh.opendns.com/dns-query",
-        "rcode": 0,
-        "answers": 2,
-        "method": "POST"
-      },
-      "overall": "ok"
-    },
-    "security-filter-dns.cleanbrowsing.org": {
-      "protocol": "dot+doh",
-      "dot": {
-        "status": "ok",
-        "latency_ms": 106,
-        "ip": "185.228.168.9",
-        "rcode": 0,
-        "answers": 2
-      },
-      "doh": {
-        "status": "ok",
-        "latency_ms": 87,
-        "url": "https://doh.cleanbrowsing.org/doh/security-filter/",
-        "rcode": 0,
-        "answers": 2,
-        "method": "POST"
-      },
-      "overall": "ok"
-    },
-    "family-filter-dns.cleanbrowsing.org": {
-      "protocol": "dot+doh",
-      "dot": {
-        "status": "ok",
-        "latency_ms": 117,
-        "ip": "185.228.168.168",
-        "rcode": 0,
-        "answers": 2
-      },
-      "doh": {
-        "status": "ok",
-        "latency_ms": 84,
-        "url": "https://doh.cleanbrowsing.org/doh/family-filter/",
-        "rcode": 0,
-        "answers": 2,
-        "method": "POST"
-      },
-      "overall": "ok"
-    },
-    "ordns.he.net": {
-      "protocol": "dot+doh",
-      "dot": {
-        "status": "ok",
-        "latency_ms": 89,
-        "ip": "74.82.42.42",
-        "rcode": 0,
-        "answers": 2
-      },
-      "doh": {
-        "status": "ok",
-        "latency_ms": 66,
-        "url": "https://ordns.he.net/dns-query",
-        "rcode": 0,
-        "answers": 2,
-        "method": "POST"
-      },
-      "overall": "ok"
-    },
-    "adult-filter-dns.cleanbrowsing.org": {
-      "protocol": "dot+doh",
-      "dot": {
-        "status": "ok",
-        "latency_ms": 109,
-        "ip": "185.228.168.10",
-        "rcode": 0,
-        "answers": 2
-      },
-      "doh": {
-        "status": "ok",
-        "latency_ms": 98,
-        "url": "https://doh.cleanbrowsing.org/doh/adult-filter/",
-        "rcode": 0,
-        "answers": 2,
-        "method": "POST"
-      },
-      "overall": "ok"
-    },
-    "wikimedia-dns.org": {
-      "protocol": "dot+doh",
-      "dot": {
-        "status": "ok",
-        "latency_ms": 148,
-        "ip": "185.71.138.138",
-        "rcode": 0,
-        "answers": 2
-      },
-      "doh": {
-        "status": "ok",
-        "latency_ms": 63,
-        "url": "https://wikimedia-dns.org/dns-query",
-        "rcode": 0,
-        "answers": 2,
-        "method": "POST"
-      },
-      "overall": "ok"
-    },
-    "familyshield.opendns.com": {
-      "protocol": "dot+doh",
-      "dot": {
-        "status": "ok",
-        "latency_ms": 94,
-        "ip": "208.67.222.123",
-        "rcode": 0,
-        "answers": 2
-      },
-      "doh": {
-        "status": "ok",
-        "latency_ms": 139,
-        "url": "https://doh.familyshield.opendns.com/dns-query",
         "rcode": 0,
         "answers": 2,
         "method": "POST"
@@ -450,14 +298,14 @@
       "protocol": "dot+doh",
       "dot": {
         "status": "ok",
-        "latency_ms": 106,
+        "latency_ms": 79,
         "ip": "208.67.222.2",
         "rcode": 0,
         "answers": 2
       },
       "doh": {
         "status": "ok",
-        "latency_ms": 135,
+        "latency_ms": 64,
         "url": "https://doh.sandbox.opendns.com/dns-query",
         "rcode": 0,
         "answers": 2,
@@ -465,114 +313,114 @@
       },
       "overall": "ok"
     },
-    "dns.nextdns.io": {
+    "family.cloudflare-dns.com": {
       "protocol": "dot+doh",
       "dot": {
         "status": "ok",
-        "latency_ms": 223,
-        "ip": "216.128.134.167",
+        "latency_ms": 260,
+        "ip": "1.1.1.3",
         "rcode": 0,
         "answers": 2
       },
       "doh": {
         "status": "ok",
-        "latency_ms": 66,
-        "url": "https://dns.nextdns.io/",
+        "latency_ms": 54,
+        "url": "https://family.cloudflare-dns.com/dns-query",
         "rcode": 0,
         "answers": 2,
         "method": "POST"
       },
       "overall": "ok"
     },
-    "dns-unfiltered.adguard.com": {
+    "familyshield.opendns.com": {
       "protocol": "dot+doh",
       "dot": {
         "status": "ok",
-        "latency_ms": 430,
-        "ip": "94.140.14.141",
+        "latency_ms": 78,
+        "ip": "208.67.220.123",
         "rcode": 0,
         "answers": 2
       },
       "doh": {
         "status": "ok",
-        "latency_ms": 149,
-        "url": "https://dns-unfiltered.adguard.com/dns-query",
+        "latency_ms": 73,
+        "url": "https://doh.familyshield.opendns.com/dns-query",
         "rcode": 0,
         "answers": 2,
         "method": "POST"
       },
       "overall": "ok"
     },
-    "dns-family.adguard.com": {
+    "1dot1dot1dot1.cloudflare-dns.com": {
       "protocol": "dot+doh",
       "dot": {
         "status": "ok",
-        "latency_ms": 450,
-        "ip": "94.140.15.16",
+        "latency_ms": 269,
+        "ip": "1.0.0.1",
         "rcode": 0,
         "answers": 2
       },
       "doh": {
         "status": "ok",
-        "latency_ms": 152,
-        "url": "https://dns-family.adguard.com/dns-query",
+        "latency_ms": 52,
+        "url": "https://1dot1dot1dot1.cloudflare-dns.com/dns-query",
         "rcode": 0,
         "answers": 2,
         "method": "POST"
       },
       "overall": "ok"
     },
-    "dns.adguard-dns.com": {
+    "family-filter-dns.cleanbrowsing.org": {
       "protocol": "dot+doh",
       "dot": {
         "status": "ok",
-        "latency_ms": 473,
-        "ip": "94.140.15.15",
+        "latency_ms": 103,
+        "ip": "185.228.168.168",
         "rcode": 0,
         "answers": 2
       },
       "doh": {
         "status": "ok",
-        "latency_ms": 135,
-        "url": "https://dns.adguard-dns.com/dns-query",
+        "latency_ms": 76,
+        "url": "https://doh.cleanbrowsing.org/doh/family-filter/",
         "rcode": 0,
         "answers": 2,
         "method": "POST"
       },
       "overall": "ok"
     },
-    "dns.adguard.com": {
+    "adult-filter-dns.cleanbrowsing.org": {
       "protocol": "dot+doh",
       "dot": {
         "status": "ok",
-        "latency_ms": 471,
-        "ip": "94.140.14.14",
+        "latency_ms": 91,
+        "ip": "185.228.168.10",
         "rcode": 0,
         "answers": 2
       },
       "doh": {
         "status": "ok",
-        "latency_ms": 151,
-        "url": "https://dns.adguard.com/dns-query",
+        "latency_ms": 91,
+        "url": "https://doh.cleanbrowsing.org/doh/adult-filter/",
         "rcode": 0,
         "answers": 2,
         "method": "POST"
       },
       "overall": "ok"
     },
-    "anycast.dns.nextdns.io": {
+    "security-filter-dns.cleanbrowsing.org": {
       "protocol": "dot+doh",
       "dot": {
         "status": "ok",
-        "latency_ms": 275,
-        "ip": "45.90.28.0",
+        "latency_ms": 89,
+        "ip": "185.228.168.9",
         "rcode": 0,
         "answers": 2
       },
       "doh": {
         "status": "ok",
-        "latency_ms": 158,
-        "url": "https://anycast.dns.nextdns.io/",
+        "latency_ms": 95,
+        "url": "https://doh.cleanbrowsing.org/doh/security-filter/",
         "rcode": 0,
         "answers": 2,
         "method": "POST"
@@ -583,8 +431,8 @@
       "protocol": "dot",
       "dot": {
         "status": "ok",
-        "latency_ms": 270,
-        "ip": "149.112.122.10",
+        "latency_ms": 38,
+        "ip": "149.112.121.10",
         "rcode": 0,
         "answers": 2
       },
@@ -594,7 +442,7 @@
       "protocol": "dot",
       "dot": {
         "status": "ok",
-        "latency_ms": 273,
+        "latency_ms": 38,
         "ip": "149.112.121.30",
         "rcode": 0,
         "answers": 2
@@ -605,26 +453,159 @@
       "protocol": "dot",
       "dot": {
         "status": "ok",
-        "latency_ms": 311,
-        "ip": "149.112.122.20",
+        "latency_ms": 40,
+        "ip": "149.112.121.20",
         "rcode": 0,
         "answers": 2
       },
       "overall": "ok"
     },
-    "dns.alidns.com": {
+    "anycast.dns.nextdns.io": {
       "protocol": "dot+doh",
       "dot": {
         "status": "ok",
-        "latency_ms": 286,
-        "ip": "223.6.6.6",
+        "latency_ms": 176,
+        "ip": "45.90.28.0",
+        "rcode": 0,
+        "answers": 2
+      },
+      "doh": {
+        "status": "ok",
+        "latency_ms": 110,
+        "url": "https://anycast.dns.nextdns.io/",
+        "rcode": 0,
+        "answers": 2,
+        "method": "POST"
+      },
+      "overall": "ok"
+    },
+    "wikimedia-dns.org": {
+      "protocol": "dot+doh",
+      "dot": {
+        "status": "ok",
+        "latency_ms": 158,
+        "ip": "185.71.138.138",
+        "rcode": 0,
+        "answers": 2
+      },
+      "doh": {
+        "status": "ok",
+        "latency_ms": 85,
+        "url": "https://wikimedia-dns.org/dns-query",
+        "rcode": 0,
+        "answers": 2,
+        "method": "POST"
+      },
+      "overall": "ok"
+    },
+    "dns-unfiltered.adguard.com": {
+      "protocol": "dot+doh",
+      "dot": {
+        "status": "ok",
+        "latency_ms": 336,
+        "ip": "94.140.14.140",
+        "rcode": 0,
+        "answers": 2
+      },
+      "doh": {
+        "status": "ok",
+        "latency_ms": 138,
+        "url": "https://dns-unfiltered.adguard.com/dns-query",
+        "rcode": 0,
+        "answers": 2,
+        "method": "POST"
+      },
+      "overall": "ok"
+    },
+    "dns.adguard-dns.com": {
+      "protocol": "dot+doh",
+      "dot": {
+        "status": "ok",
+        "latency_ms": 386,
+        "ip": "94.140.15.15",
+        "rcode": 0,
+        "answers": 2
+      },
+      "doh": {
+        "status": "ok",
+        "latency_ms": 138,
+        "url": "https://dns.adguard-dns.com/dns-query",
+        "rcode": 0,
+        "answers": 2,
+        "method": "POST"
+      },
+      "overall": "ok"
+    },
+    "dns-family.adguard.com": {
+      "protocol": "dot+doh",
+      "dot": {
+        "status": "ok",
+        "latency_ms": 415,
+        "ip": "94.140.15.16",
+        "rcode": 0,
+        "answers": 2
+      },
+      "doh": {
+        "status": "ok",
+        "latency_ms": 131,
+        "url": "https://dns-family.adguard.com/dns-query",
+        "rcode": 0,
+        "answers": 2,
+        "method": "POST"
+      },
+      "overall": "ok"
+    },
+    "dns.adguard.com": {
+      "protocol": "dot+doh",
+      "dot": {
+        "status": "ok",
+        "latency_ms": 435,
+        "ip": "94.140.15.15",
+        "rcode": 0,
+        "answers": 2
+      },
+      "doh": {
+        "status": "ok",
+        "latency_ms": 129,
+        "url": "https://dns.adguard.com/dns-query",
+        "rcode": 0,
+        "answers": 2,
+        "method": "POST"
+      },
+      "overall": "ok"
+    },
+    "dns.nextdns.io": {
+      "protocol": "dot+doh",
+      "dot": {
+        "status": "ok",
+        "latency_ms": 301,
+        "ip": "64.234.232.167",
         "rcode": 0,
         "answers": 2
       },
       "doh": {
         "status": "ok",
         "latency_ms": 120,
-        "url": "https://dns.alidns.com/dns-query",
+        "url": "https://dns.nextdns.io/",
+        "rcode": 0,
+        "answers": 2,
+        "method": "POST"
+      },
+      "overall": "ok"
+    },
+    "ordns.he.net": {
+      "protocol": "dot+doh",
+      "dot": {
+        "status": "ok",
+        "latency_ms": 377,
+        "ip": "74.82.42.42",
+        "rcode": 0,
+        "answers": 2
+      },
+      "doh": {
+        "status": "ok",
+        "latency_ms": 58,
+        "url": "https://ordns.he.net/dns-query",
         "rcode": 0,
         "answers": 2,
         "method": "POST"
@@ -635,34 +616,15 @@
       "protocol": "dot+doh",
       "dot": {
         "status": "ok",
-        "latency_ms": 614,
+        "latency_ms": 536,
         "ip": "157.90.95.113",
         "rcode": 0,
         "answers": 2
       },
       "doh": {
         "status": "ok",
-        "latency_ms": 392,
+        "latency_ms": 324,
         "url": "https://low.kahfguard.com/dns-query",
-        "rcode": 0,
-        "answers": 2,
-        "method": "POST"
-      },
-      "overall": "ok"
-    },
-    "high.kahfguard.com": {
-      "protocol": "dot+doh",
-      "dot": {
-        "status": "ok",
-        "latency_ms": 621,
-        "ip": "157.90.95.113",
-        "rcode": 0,
-        "answers": 2
-      },
-      "doh": {
-        "status": "ok",
-        "latency_ms": 386,
-        "url": "https://high.kahfguard.com/dns-query",
         "rcode": 0,
         "answers": 2,
         "method": "POST"
@@ -673,15 +635,57 @@
       "protocol": "dot+doh",
       "dot": {
         "status": "ok",
-        "latency_ms": 615,
-        "ip": "157.90.95.113",
+        "latency_ms": 530,
+        "ip": "46.4.74.205",
         "rcode": 0,
         "answers": 2
       },
       "doh": {
         "status": "ok",
-        "latency_ms": 394,
+        "latency_ms": 331,
         "url": "https://medium.kahfguard.com/dns-query",
+        "rcode": 0,
+        "answers": 2,
+        "method": "POST"
+      },
+      "overall": "ok"
+    },
+    "high.kahfguard.com": {
+      "protocol": "dot+doh",
+      "dot": {
+        "status": "ok",
+        "latency_ms": 527,
+        "ip": "142.132.207.231",
+        "rcode": 0,
+        "answers": 2
+      },
+      "doh": {
+        "status": "ok",
+        "latency_ms": 337,
+        "url": "https://high.kahfguard.com/dns-query",
+        "rcode": 0,
+        "answers": 2,
+        "method": "POST"
+      },
+      "overall": "ok"
+    },
+    "dns-dot.dnsforfamily.com": {
+      "protocol": "dot",
+      "dot": {
+        "status": "ok",
+        "latency_ms": 446,
+        "ip": "167.235.236.107",
+        "rcode": 0,
+        "answers": 2
+      },
+      "overall": "ok"
+    },
+    "dns-doh.dnsforfamily.com": {
+      "protocol": "doh",
+      "doh": {
+        "status": "ok",
+        "latency_ms": 365,
+        "url": "https://dns-doh.dnsforfamily.com/dns-query",
         "rcode": 0,
         "answers": 2,
         "method": "POST"
@@ -692,19 +696,26 @@
       "protocol": "dot",
       "dot": {
         "status": "ok",
-        "latency_ms": 681,
-        "ip": "193.17.47.1",
+        "latency_ms": 647,
+        "ip": "185.43.135.1",
         "rcode": 0,
         "answers": 2
       },
       "overall": "ok"
     },
-    "dns-doh.dnsforfamily.com": {
-      "protocol": "doh",
+    "dns.alidns.com": {
+      "protocol": "dot+doh",
+      "dot": {
+        "status": "ok",
+        "latency_ms": 417,
+        "ip": "223.6.6.6",
+        "rcode": 0,
+        "answers": 2
+      },
       "doh": {
         "status": "ok",
-        "latency_ms": 420,
-        "url": "https://dns-doh.dnsforfamily.com/dns-query",
+        "latency_ms": 219,
+        "url": "https://dns.alidns.com/dns-query",
         "rcode": 0,
         "answers": 2,
         "method": "POST"
@@ -715,60 +726,26 @@
       "protocol": "dot",
       "dot": {
         "status": "ok",
-        "latency_ms": 739,
+        "latency_ms": 863,
         "ip": "103.2.57.5",
         "rcode": 0,
         "answers": 2
       },
       "overall": "ok"
     },
-    "dns-dot.dnsforfamily.com": {
-      "protocol": "dot",
-      "dot": {
-        "status": "ok",
-        "latency_ms": 551,
-        "ip": "167.235.236.107",
-        "rcode": 0,
-        "answers": 2
-      },
-      "overall": "ok"
-    },
-    "dot.pub": {
-      "protocol": "dot",
-      "dot": {
-        "status": "ok",
-        "latency_ms": 723,
-        "ip": "1.12.12.12",
-        "rcode": 0,
-        "answers": 2
-      },
-      "overall": "ok"
-    },
-    "doh.360.cn": {
-      "protocol": "doh",
-      "doh": {
-        "status": "ok",
-        "latency_ms": 705,
-        "url": "https://doh.360.cn/dns-query",
-        "rcode": 0,
-        "answers": 2,
-        "method": "POST"
-      },
-      "overall": "ok"
-    },
-    "dns.switch.ch": {
+    "fdns1.dismail.de": {
       "protocol": "dot+doh",
       "dot": {
         "status": "ok",
-        "latency_ms": 523,
-        "ip": "130.59.31.248",
+        "latency_ms": 669,
+        "ip": "116.203.32.217",
         "rcode": 0,
         "answers": 2
       },
       "doh": {
         "status": "ok",
-        "latency_ms": 380,
-        "url": "https://dns.switch.ch/dns-query",
+        "latency_ms": 310,
+        "url": "https://fdns1.dismail.de/dns-query",
         "rcode": 0,
         "answers": 2,
         "method": "POST"
@@ -779,10 +756,34 @@
       "protocol": "dot",
       "dot": {
         "status": "ok",
-        "latency_ms": 560,
+        "latency_ms": 445,
         "ip": "78.46.244.143",
         "rcode": 0,
         "answers": 2
+      },
+      "overall": "ok"
+    },
+    "dot.pub": {
+      "protocol": "dot",
+      "dot": {
+        "status": "ok",
+        "latency_ms": 856,
+        "ip": "1.12.12.12",
+        "rcode": 0,
+        "answers": 2
+      },
+      "overall": "ok"
+    },
+    "doh-de.blahdns.com": {
+      "protocol": "doh",
+      "doh": {
+        "status": "ok",
+        "latency_ms": 451,
+        "url": "https://doh-de.blahdns.com/dns-query",
+        "error": "ValueError: HTTP 403",
+        "rcode": 0,
+        "answers": 2,
+        "method": "POST"
       },
       "overall": "ok"
     },
@@ -790,34 +791,15 @@
       "protocol": "dot+doh",
       "dot": {
         "status": "ok",
-        "latency_ms": 762,
+        "latency_ms": 685,
         "ip": "159.69.114.157",
         "rcode": 0,
         "answers": 2
       },
       "doh": {
         "status": "ok",
-        "latency_ms": 384,
+        "latency_ms": 311,
         "url": "https://fdns2.dismail.de/dns-query",
-        "rcode": 0,
-        "answers": 2,
-        "method": "POST"
-      },
-      "overall": "ok"
-    },
-    "fdns1.dismail.de": {
-      "protocol": "dot+doh",
-      "dot": {
-        "status": "ok",
-        "latency_ms": 760,
-        "ip": "116.203.32.217",
-        "rcode": 0,
-        "answers": 2
-      },
-      "doh": {
-        "status": "ok",
-        "latency_ms": 388,
-        "url": "https://fdns1.dismail.de/dns-query",
         "rcode": 0,
         "answers": 2,
         "method": "POST"
@@ -828,23 +810,10 @@
       "protocol": "dot",
       "dot": {
         "status": "ok",
-        "latency_ms": 1319,
-        "ip": "77.88.8.8",
+        "latency_ms": 1141,
+        "ip": "77.88.8.1",
         "rcode": 0,
         "answers": 2
-      },
-      "overall": "ok"
-    },
-    "doh-de.blahdns.com": {
-      "protocol": "doh",
-      "doh": {
-        "status": "ok",
-        "latency_ms": 630,
-        "url": "https://doh-de.blahdns.com/dns-query",
-        "error": "ValueError: HTTP 403",
-        "rcode": 0,
-        "answers": 2,
-        "method": "POST"
       },
       "overall": "ok"
     },
@@ -852,7 +821,7 @@
       "protocol": "doh",
       "doh": {
         "status": "ok",
-        "latency_ms": 1385,
+        "latency_ms": 1212,
         "url": "https://doh.sb/dns-query",
         "rcode": 0,
         "answers": 2,
@@ -860,43 +829,30 @@
       },
       "overall": "ok"
     },
-    "doh.pub": {
-      "protocol": "doh",
-      "doh": {
+    "dot.sb": {
+      "protocol": "dot",
+      "dot": {
         "status": "ok",
-        "latency_ms": 1107,
-        "url": "https://doh.pub/dns-query",
+        "latency_ms": 1247,
+        "ip": "185.222.222.222",
         "rcode": 0,
-        "answers": 2,
-        "method": "POST"
+        "answers": 2
       },
       "overall": "ok"
     },
-    "dns.twnic.tw": {
+    "dns.switch.ch": {
       "protocol": "dot+doh",
       "dot": {
         "status": "ok",
-        "latency_ms": 920,
-        "ip": "101.101.101.101",
+        "latency_ms": 798,
+        "ip": "130.59.31.248",
         "rcode": 0,
         "answers": 2
       },
       "doh": {
         "status": "ok",
-        "latency_ms": 496,
-        "url": "https://dns.twnic.tw/dns-query",
-        "rcode": 0,
-        "answers": 2,
-        "method": "POST"
-      },
-      "overall": "ok"
-    },
-    "doh.libredns.gr": {
-      "protocol": "doh",
-      "doh": {
-        "status": "ok",
-        "latency_ms": 539,
-        "url": "https://doh.libredns.gr/dns-query",
+        "latency_ms": 281,
+        "url": "https://dns.switch.ch/dns-query",
         "rcode": 0,
         "answers": 2,
         "method": "POST"
@@ -907,10 +863,22 @@
       "protocol": "dot",
       "dot": {
         "status": "ok",
-        "latency_ms": 412,
+        "latency_ms": 194,
         "ip": "199.58.83.33",
         "rcode": 0,
         "answers": 2
+      },
+      "overall": "ok"
+    },
+    "doh.libredns.gr": {
+      "protocol": "doh",
+      "doh": {
+        "status": "ok",
+        "latency_ms": 525,
+        "url": "https://doh.libredns.gr/dns-query",
+        "rcode": 0,
+        "answers": 2,
+        "method": "POST"
       },
       "overall": "ok"
     },
@@ -918,89 +886,22 @@
       "protocol": "dot",
       "dot": {
         "status": "ok",
-        "latency_ms": 514,
+        "latency_ms": 475,
         "ip": "46.224.208.209",
         "rcode": 0,
         "answers": 2
       },
       "overall": "ok"
     },
-    "dns.bebasid.com": {
-      "protocol": "dot+doh",
-      "dot": {
-        "status": "ok",
-        "latency_ms": 856,
-        "ip": "51.79.168.220",
-        "rcode": 0,
-        "answers": 2
-      },
+    "doh.360.cn": {
+      "protocol": "doh",
       "doh": {
         "status": "ok",
-        "latency_ms": 650,
-        "url": "https://dns.bebasid.com/dns-query",
+        "latency_ms": 1212,
+        "url": "https://doh.360.cn/dns-query",
         "rcode": 0,
         "answers": 2,
         "method": "POST"
-      },
-      "overall": "ok"
-    },
-    "dns.comss.one": {
-      "protocol": "dot+doh",
-      "dot": {
-        "status": "ok",
-        "latency_ms": 696,
-        "ip": "45.8.146.108",
-        "rcode": 0,
-        "answers": 2
-      },
-      "doh": {
-        "status": "ok",
-        "latency_ms": 508,
-        "url": "https://dns.comss.one/dns-query",
-        "rcode": 0,
-        "answers": 2,
-        "method": "POST"
-      },
-      "overall": "ok"
-    },
-    "dot.libredns.gr": {
-      "protocol": "dot",
-      "dot": {
-        "status": "ok",
-        "latency_ms": 746,
-        "ip": "116.202.176.26",
-        "rcode": 0,
-        "answers": 2
-      },
-      "overall": "ok"
-    },
-    "unfiltered.dns.bebasid.com": {
-      "protocol": "dot+doh",
-      "dot": {
-        "status": "ok",
-        "latency_ms": 906,
-        "ip": "103.155.191.184",
-        "rcode": 0,
-        "answers": 2
-      },
-      "doh": {
-        "status": "ok",
-        "latency_ms": 613,
-        "url": "https://dns.bebasid.com/dns-query",
-        "rcode": 0,
-        "answers": 2,
-        "method": "POST"
-      },
-      "overall": "ok"
-    },
-    "ibksturm.synology.me": {
-      "protocol": "dot",
-      "dot": {
-        "status": "ok",
-        "latency_ms": 633,
-        "ip": "213.196.191.96",
-        "rcode": 0,
-        "answers": 2
       },
       "overall": "ok"
     },
@@ -1008,34 +909,15 @@
       "protocol": "dot+doh",
       "dot": {
         "status": "ok",
-        "latency_ms": 234,
+        "latency_ms": 179,
         "ip": "137.66.7.89",
         "rcode": 0,
         "answers": 1
       },
       "doh": {
         "status": "ok",
-        "latency_ms": 151,
+        "latency_ms": 192,
         "url": "https://max.rethinkdns.com/dns-query",
-        "rcode": 0,
-        "answers": 1,
-        "method": "POST"
-      },
-      "overall": "ok"
-    },
-    "dnsforge.de": {
-      "protocol": "dot+doh",
-      "dot": {
-        "status": "ok",
-        "latency_ms": 649,
-        "ip": "91.99.154.175",
-        "rcode": 0,
-        "answers": 2
-      },
-      "doh": {
-        "status": "ok",
-        "latency_ms": 381,
-        "url": "https://dnsforge.de/dns-query",
         "rcode": 0,
         "answers": 2,
         "method": "POST"
@@ -1046,15 +928,95 @@
       "protocol": "dot+doh",
       "dot": {
         "status": "ok",
-        "latency_ms": 592,
+        "latency_ms": 482,
         "ip": "185.150.99.255",
         "rcode": 0,
         "answers": 2
       },
       "doh": {
         "status": "ok",
-        "latency_ms": 448,
+        "latency_ms": 321,
         "url": "https://doh.ffmuc.net/dns-query",
+        "rcode": 0,
+        "answers": 2,
+        "method": "POST"
+      },
+      "overall": "ok"
+    },
+    "dns.comss.one": {
+      "protocol": "dot+doh",
+      "dot": {
+        "status": "ok",
+        "latency_ms": 637,
+        "ip": "45.8.146.110",
+        "rcode": 0,
+        "answers": 2
+      },
+      "doh": {
+        "status": "ok",
+        "latency_ms": 631,
+        "url": "https://dns.comss.one/dns-query",
+        "rcode": 0,
+        "answers": 2,
+        "method": "POST"
+      },
+      "overall": "ok"
+    },
+    "dnsforge.de": {
+      "protocol": "dot+doh",
+      "dot": {
+        "status": "ok",
+        "latency_ms": 704,
+        "ip": "91.99.154.175",
+        "rcode": 0,
+        "answers": 2
+      },
+      "doh": {
+        "status": "ok",
+        "latency_ms": 309,
+        "url": "https://dnsforge.de/dns-query",
+        "rcode": 0,
+        "answers": 2,
+        "method": "POST"
+      },
+      "overall": "ok"
+    },
+    "dot.libredns.gr": {
+      "protocol": "dot",
+      "dot": {
+        "status": "ok",
+        "latency_ms": 847,
+        "ip": "116.202.176.26",
+        "rcode": 0,
+        "answers": 2
+      },
+      "overall": "ok"
+    },
+    "doh.pub": {
+      "protocol": "doh",
+      "doh": {
+        "status": "ok",
+        "latency_ms": 1431,
+        "url": "https://doh.pub/dns-query",
+        "rcode": 0,
+        "answers": 2,
+        "method": "POST"
+      },
+      "overall": "ok"
+    },
+    "unfiltered.dns.bebasid.com": {
+      "protocol": "dot+doh",
+      "dot": {
+        "status": "ok",
+        "latency_ms": 943,
+        "ip": "51.79.168.220",
+        "rcode": 0,
+        "answers": 2
+      },
+      "doh": {
+        "status": "ok",
+        "latency_ms": 694,
+        "url": "https://dns.bebasid.com/dns-query",
         "rcode": 0,
         "answers": 2,
         "method": "POST"
@@ -1065,10 +1027,29 @@
       "protocol": "dot",
       "dot": {
         "status": "ok",
-        "latency_ms": 842,
+        "latency_ms": 675,
         "ip": "185.49.141.38",
         "rcode": 0,
         "answers": 2
+      },
+      "overall": "ok"
+    },
+    "dns.bebasid.com": {
+      "protocol": "dot+doh",
+      "dot": {
+        "status": "ok",
+        "latency_ms": 1028,
+        "ip": "103.155.191.184",
+        "rcode": 0,
+        "answers": 2
+      },
+      "doh": {
+        "status": "ok",
+        "latency_ms": 726,
+        "url": "https://dns.bebasid.com/dns-query",
+        "rcode": 0,
+        "answers": 2,
+        "method": "POST"
       },
       "overall": "ok"
     },
@@ -1076,7 +1057,7 @@
       "protocol": "dot",
       "dot": {
         "status": "ok",
-        "latency_ms": 667,
+        "latency_ms": 766,
         "ip": "89.233.43.71",
         "rcode": 0,
         "answers": 2
@@ -1087,10 +1068,29 @@
       "protocol": "dot",
       "dot": {
         "status": "ok",
-        "latency_ms": 650,
+        "latency_ms": 849,
         "ip": "91.239.100.100",
         "rcode": 0,
         "answers": 2
+      },
+      "overall": "ok"
+    },
+    "dns.digitale-gesellschaft.ch": {
+      "protocol": "dot+doh",
+      "dot": {
+        "status": "ok",
+        "latency_ms": 872,
+        "ip": "185.95.218.43",
+        "rcode": 0,
+        "answers": 2
+      },
+      "doh": {
+        "status": "ok",
+        "latency_ms": 306,
+        "url": "https://dns.digitale-gesellschaft.ch/dns-query",
+        "rcode": 0,
+        "answers": 2,
+        "method": "POST"
       },
       "overall": "ok"
     },
@@ -1098,8 +1098,27 @@
       "protocol": "doh",
       "doh": {
         "status": "ok",
-        "latency_ms": 649,
+        "latency_ms": 740,
         "url": "https://doh.tiar.app/dns-query",
+        "rcode": 0,
+        "answers": 2,
+        "method": "POST"
+      },
+      "overall": "ok"
+    },
+    "dns.twnic.tw": {
+      "protocol": "dot+doh",
+      "dot": {
+        "status": "ok",
+        "latency_ms": 1373,
+        "ip": "101.101.101.101",
+        "rcode": 0,
+        "answers": 2
+      },
+      "doh": {
+        "status": "ok",
+        "latency_ms": 603,
+        "url": "https://dns.twnic.tw/dns-query",
         "rcode": 0,
         "answers": 2,
         "method": "POST"
@@ -1110,21 +1129,29 @@
       "protocol": "dot",
       "dot": {
         "status": "ok",
-        "latency_ms": 713,
+        "latency_ms": 945,
         "ip": "45.76.113.31",
         "rcode": 0,
         "answers": 2
       },
       "overall": "ok"
     },
-    "dot.sb": {
-      "protocol": "dot",
+    "dns.njal.la": {
+      "protocol": "dot+doh",
       "dot": {
         "status": "ok",
-        "latency_ms": 2163,
-        "ip": "185.222.222.222",
+        "latency_ms": 565,
+        "ip": "95.215.19.53",
         "rcode": 0,
         "answers": 2
+      },
+      "doh": {
+        "status": "ok",
+        "latency_ms": 289,
+        "url": "https://dns.njal.la/dns-query",
+        "rcode": 0,
+        "answers": 2,
+        "method": "POST"
       },
       "overall": "ok"
     },
@@ -1132,26 +1159,45 @@
       "protocol": "dot",
       "dot": {
         "status": "ok",
-        "latency_ms": 922,
+        "latency_ms": 1004,
         "ip": "174.138.29.175",
         "rcode": 0,
         "answers": 2
       },
       "overall": "ok"
     },
-    "dns.digitale-gesellschaft.ch": {
+    "ric.openbld.net": {
       "protocol": "dot+doh",
       "dot": {
         "status": "ok",
-        "latency_ms": 981,
-        "ip": "185.95.218.42",
+        "latency_ms": 552,
+        "ip": "49.13.231.3",
+        "rcode": 0,
+        "answers": 1
+      },
+      "doh": {
+        "status": "ok",
+        "latency_ms": 297,
+        "url": "https://ric.openbld.net/dns-query",
+        "rcode": 0,
+        "answers": 1,
+        "method": "POST"
+      },
+      "overall": "ok"
+    },
+    "dns.aa.net.uk": {
+      "protocol": "dot+doh",
+      "dot": {
+        "status": "ok",
+        "latency_ms": 877,
+        "ip": "217.169.20.23",
         "rcode": 0,
         "answers": 2
       },
       "doh": {
         "status": "ok",
-        "latency_ms": 411,
-        "url": "https://dns.digitale-gesellschaft.ch/dns-query",
+        "latency_ms": 239,
+        "url": "https://dns.aa.net.uk/dns-query",
         "rcode": 0,
         "answers": 2,
         "method": "POST"
@@ -1162,91 +1208,15 @@
       "protocol": "dot+doh",
       "dot": {
         "status": "ok",
-        "latency_ms": 495,
-        "ip": "38.107.232.115",
+        "latency_ms": 689,
+        "ip": "38.107.237.45",
         "rcode": 0,
         "answers": 2
       },
       "doh": {
         "status": "ok",
-        "latency_ms": 233,
+        "latency_ms": 221,
         "url": "https://ada.openbld.net/dns-query",
-        "rcode": 0,
-        "answers": 2,
-        "method": "POST"
-      },
-      "overall": "ok"
-    },
-    "dns.njal.la": {
-      "protocol": "dot+doh",
-      "dot": {
-        "status": "ok",
-        "latency_ms": 669,
-        "ip": "95.215.19.53",
-        "rcode": 0,
-        "answers": 2
-      },
-      "doh": {
-        "status": "ok",
-        "latency_ms": 382,
-        "url": "https://dns.njal.la/dns-query",
-        "rcode": 0,
-        "answers": 2,
-        "method": "POST"
-      },
-      "overall": "ok"
-    },
-    "ric.openbld.net": {
-      "protocol": "dot+doh",
-      "dot": {
-        "status": "ok",
-        "latency_ms": 540,
-        "ip": "116.203.84.65",
-        "rcode": 0,
-        "answers": 1
-      },
-      "doh": {
-        "status": "ok",
-        "latency_ms": 584,
-        "url": "https://ric.openbld.net/dns-query",
-        "rcode": 0,
-        "answers": 1,
-        "method": "POST"
-      },
-      "overall": "ok"
-    },
-    "syd.adfilter.net": {
-      "protocol": "dot+doh",
-      "dot": {
-        "status": "ok",
-        "latency_ms": 732,
-        "ip": "112.213.32.219",
-        "rcode": 0,
-        "answers": 2
-      },
-      "doh": {
-        "status": "ok",
-        "latency_ms": 501,
-        "url": "https://syd.adfilter.net/dns-query",
-        "rcode": 0,
-        "answers": 2,
-        "method": "POST"
-      },
-      "overall": "ok"
-    },
-    "dot1.applied-privacy.net": {
-      "protocol": "dot+doh",
-      "dot": {
-        "status": "ok",
-        "latency_ms": 594,
-        "ip": "146.255.56.98",
-        "rcode": 0,
-        "answers": 2
-      },
-      "doh": {
-        "status": "ok",
-        "latency_ms": 486,
-        "url": "https://doh.applied-privacy.net/query",
         "rcode": 0,
         "answers": 2,
         "method": "POST"
@@ -1257,14 +1227,14 @@
       "protocol": "dot+doh",
       "dot": {
         "status": "ok",
-        "latency_ms": 678,
+        "latency_ms": 570,
         "ip": "86.54.11.1",
         "rcode": 0,
         "answers": 2
       },
       "doh": {
         "status": "ok",
-        "latency_ms": 533,
+        "latency_ms": 415,
         "url": "https://protective.joindns4.eu/dns-query",
         "rcode": 0,
         "answers": 2,
@@ -1276,14 +1246,14 @@
       "protocol": "dot+doh",
       "dot": {
         "status": "ok",
-        "latency_ms": 696,
+        "latency_ms": 568,
         "ip": "86.54.11.12",
         "rcode": 0,
         "answers": 2
       },
       "doh": {
         "status": "ok",
-        "latency_ms": 539,
+        "latency_ms": 418,
         "url": "https://child.joindns4.eu/dns-query",
         "rcode": 0,
         "answers": 2,
@@ -1295,14 +1265,14 @@
       "protocol": "dot+doh",
       "dot": {
         "status": "ok",
-        "latency_ms": 711,
+        "latency_ms": 547,
         "ip": "86.54.11.213",
         "rcode": 0,
         "answers": 2
       },
       "doh": {
         "status": "ok",
-        "latency_ms": 516,
+        "latency_ms": 415,
         "url": "https://noads.joindns4.eu/dns-query",
         "rcode": 0,
         "answers": 2,
@@ -1314,15 +1284,34 @@
       "protocol": "dot+doh",
       "dot": {
         "status": "ok",
-        "latency_ms": 747,
-        "ip": "86.54.11.11",
+        "latency_ms": 503,
+        "ip": "86.54.11.211",
         "rcode": 0,
         "answers": 2
       },
       "doh": {
         "status": "ok",
-        "latency_ms": 522,
+        "latency_ms": 417,
         "url": "https://child-noads.joindns4.eu/dns-query",
+        "rcode": 0,
+        "answers": 2,
+        "method": "POST"
+      },
+      "overall": "ok"
+    },
+    "dot1.applied-privacy.net": {
+      "protocol": "dot+doh",
+      "dot": {
+        "status": "ok",
+        "latency_ms": 494,
+        "ip": "146.255.56.98",
+        "rcode": 0,
+        "answers": 2
+      },
+      "doh": {
+        "status": "ok",
+        "latency_ms": 384,
+        "url": "https://doh.applied-privacy.net/query",
         "rcode": 0,
         "answers": 2,
         "method": "POST"
@@ -1333,72 +1322,15 @@
       "protocol": "dot+doh",
       "dot": {
         "status": "ok",
-        "latency_ms": 699,
+        "latency_ms": 549,
         "ip": "86.54.11.100",
         "rcode": 0,
         "answers": 2
       },
       "doh": {
         "status": "ok",
-        "latency_ms": 528,
+        "latency_ms": 414,
         "url": "https://unfiltered.joindns4.eu/dns-query",
-        "rcode": 0,
-        "answers": 2,
-        "method": "POST"
-      },
-      "overall": "ok"
-    },
-    "dns.aa.net.uk": {
-      "protocol": "dot+doh",
-      "dot": {
-        "status": "ok",
-        "latency_ms": 1179,
-        "ip": "217.169.20.22",
-        "rcode": 0,
-        "answers": 2
-      },
-      "doh": {
-        "status": "ok",
-        "latency_ms": 344,
-        "url": "https://dns.aa.net.uk/dns-query",
-        "rcode": 0,
-        "answers": 2,
-        "method": "POST"
-      },
-      "overall": "ok"
-    },
-    "per.adfilter.net": {
-      "protocol": "dot+doh",
-      "dot": {
-        "status": "ok",
-        "latency_ms": 883,
-        "ip": "203.29.241.76",
-        "rcode": 0,
-        "answers": 2
-      },
-      "doh": {
-        "status": "ok",
-        "latency_ms": 630,
-        "url": "https://per.adfilter.net/dns-query",
-        "rcode": 0,
-        "answers": 2,
-        "method": "POST"
-      },
-      "overall": "ok"
-    },
-    "adl.adfilter.net": {
-      "protocol": "dot+doh",
-      "dot": {
-        "status": "ok",
-        "latency_ms": 980,
-        "ip": "103.249.238.124",
-        "rcode": 0,
-        "answers": 2
-      },
-      "doh": {
-        "status": "ok",
-        "latency_ms": 559,
-        "url": "https://adl.adfilter.net/dns-query",
         "rcode": 0,
         "answers": 2,
         "method": "POST"
@@ -1409,15 +1341,72 @@
       "protocol": "dot+doh",
       "dot": {
         "status": "ok",
-        "latency_ms": 880,
-        "ip": "46.226.143.83",
+        "latency_ms": 660,
+        "ip": "46.226.143.86",
         "rcode": 0,
         "answers": 2
       },
       "doh": {
         "status": "ok",
-        "latency_ms": 443,
+        "latency_ms": 337,
         "url": "https://dns.cert.ee/dns-query",
+        "rcode": 0,
+        "answers": 2,
+        "method": "POST"
+      },
+      "overall": "ok"
+    },
+    "syd.adfilter.net": {
+      "protocol": "dot+doh",
+      "dot": {
+        "status": "ok",
+        "latency_ms": 971,
+        "ip": "112.213.32.219",
+        "rcode": 0,
+        "answers": 2
+      },
+      "doh": {
+        "status": "ok",
+        "latency_ms": 621,
+        "url": "https://syd.adfilter.net/dns-query",
+        "rcode": 0,
+        "answers": 2,
+        "method": "POST"
+      },
+      "overall": "ok"
+    },
+    "adl.adfilter.net": {
+      "protocol": "dot+doh",
+      "dot": {
+        "status": "ok",
+        "latency_ms": 1129,
+        "ip": "103.249.238.124",
+        "rcode": 0,
+        "answers": 2
+      },
+      "doh": {
+        "status": "ok",
+        "latency_ms": 710,
+        "url": "https://adl.adfilter.net/dns-query",
+        "rcode": 0,
+        "answers": 2,
+        "method": "POST"
+      },
+      "overall": "ok"
+    },
+    "per.adfilter.net": {
+      "protocol": "dot+doh",
+      "dot": {
+        "status": "ok",
+        "latency_ms": 1091,
+        "ip": "203.29.241.76",
+        "rcode": 0,
+        "answers": 2
+      },
+      "doh": {
+        "status": "ok",
+        "latency_ms": 752,
+        "url": "https://per.adfilter.net/dns-query",
         "rcode": 0,
         "answers": 2,
         "method": "POST"
@@ -1428,14 +1417,14 @@
       "protocol": "dot+doh",
       "dot": {
         "status": "ok",
-        "latency_ms": 930,
+        "latency_ms": 1011,
         "ip": "103.155.191.224",
         "rcode": 0,
         "answers": 2
       },
       "doh": {
         "status": "ok",
-        "latency_ms": 656,
+        "latency_ms": 725,
         "url": "https://dns.caliph.dev/dns-query",
         "rcode": 0,
         "answers": 2,
@@ -1447,14 +1436,14 @@
       "protocol": "dot+doh",
       "dot": {
         "status": "ok",
-        "latency_ms": 1083,
+        "latency_ms": 1094,
         "ip": "52.80.248.44",
         "rcode": 0,
         "answers": 2
       },
       "doh": {
         "status": "ok",
-        "latency_ms": 735,
+        "latency_ms": 1017,
         "url": "https://doh.onedns.net/dns-query",
         "rcode": 0,
         "answers": 2,
@@ -1462,11 +1451,22 @@
       },
       "overall": "ok"
     },
+    "ibksturm.synology.me": {
+      "protocol": "dot",
+      "dot": {
+        "status": "ok",
+        "latency_ms": 4622,
+        "ip": "213.196.191.96",
+        "rcode": 0,
+        "answers": 2
+      },
+      "overall": "ok"
+    },
     "dot.360.cn": {
       "protocol": "dot",
       "dot": {
         "status": "ok",
-        "latency_ms": 9589,
+        "latency_ms": 9972,
         "ip": "101.198.193.29",
         "rcode": 0,
         "answers": 2
@@ -1477,7 +1477,7 @@
       "protocol": "dot+doh",
       "dot": {
         "status": "error",
-        "latency_ms": 8187,
+        "latency_ms": 8313,
         "ip": "194.242.2.2",
         "error": "OSError: [Errno 101] Network is unreachable"
       },
@@ -1491,7 +1491,7 @@
       "protocol": "dot+doh",
       "dot": {
         "status": "error",
-        "latency_ms": 8141,
+        "latency_ms": 8222,
         "ip": "194.242.2.3",
         "error": "OSError: [Errno 101] Network is unreachable"
       },
